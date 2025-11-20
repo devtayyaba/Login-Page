@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap");
+
+* {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(35, 9, 65);
+}
+
+.container {
+  width: 20rem;
+  height: 20rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container span {
+  position: absolute;
+  background-color: rgb(58, 95, 98);
+  width: 2rem;
+  height: 0.4rem;
+  left: 0;
+  border-radius: 0.5rem;
+  transform-origin: 160px;
+  transform: scale(1.6) rotate(calc(var(--i) * (360deg / 50)));
+  animation: animateBlink 3s linear infinite;
+  animation-delay: calc(var(--i) * (3s / 50));
+}
+
+@keyframes animateBlink {
+  0% {
+    background-color: rgb(58, 95, 98);
+  }
+
+  25% {
+    background-color: aqua;
+  }
+}
+
+.login-box {
+  position: absolute;
+  width: 30rem;
+}
+
+.login-box h1 {
+  font-size: 2em;
+  text-align: center;
+  color: aqua;
+}
+
+.login-box form {
+  padding: 0 5rem;
+  width: 100%;
+}
+
+.input-box {
+  position: relative;
+  margin: 1.8rem 0;
+}
+
+.input-box input {
+  width: 100%;
+  height: 3rem;
+  background-color: transparent;
+  border: 2px solid rgb(70, 95, 129);
+  outline: none;
+  font-size: 1em;
+  color: azure;
+  padding: 0 1.4rem;
+  border-radius: 2.5rem;
+}
+
+.input-box input:focus,
+.input-box input:valid {
+  border: 2px solid aqua;
+}
+
+.input-box label {
+  position: absolute;
+  top: 50%;
+  left: 1.5rem;
+  transform: translateY(-50%);
+  color: azure;
+  pointer-events: none;
+  transition: all 0.35s ease;
+  background-color: transparent;
+}
+
+.input-box input:focus ~ label,
+.input-box input:not(:placeholder-shown) ~ label {
+  top: -10px;
+  left: 1.2rem;
+  font-size: 0.75rem;
+  color: aqua;
+  background-color: rgb(35, 9, 65);
+  padding: 0 0.8rem;
+  transform: translateY(0);
+}
+
+.forgot-password {
+  margin: -1rem 0 0.9rem;
+  text-align: center;
+}
+
+.forgot-password a {
+  font-size: 0.85em;
+  color: azure;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  width: 100%;
+  height: 3rem;
+  background-color: aqua;
+  border: none;
+  outline: none;
+  border-radius: 2.5rem;
+  cursor: pointer;
+  font-size: 1em;
+  color: rgb(45, 45, 45);
+  font-weight: 600;
+}
+
+.signup-link {
+  margin: 1.5rem 0 1rem;
+  text-align: center;
+}
+
+.signup-link a {
+  font-size: 1em;
+  color: aqua;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
